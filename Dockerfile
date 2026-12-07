@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
-ARG YADISK_VERSION=0.1.6.1081
-ARG YADISK_SHA256=7970b3da0ad644f06f7b3ae4f0c69cc28d4730f95a0a02b7af2b58eb6000f9c5
+ARG YADISK_VERSION=0.1.6.1082
+ARG YADISK_SHA256=7db9bab28aa82da3ec5fe36cd34c0352f515ecbe3f693dac9cfc00d67eb30c6c
 
 # --- Stage 1: Download package ---
 FROM curlimages/curl:8.23.0@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 AS downloader
