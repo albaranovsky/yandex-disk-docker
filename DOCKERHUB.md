@@ -1,6 +1,6 @@
 # Yandex.Disk CLI in Docker
 
-Official **Yandex.Disk CLI v0.1.6.1081** with persistent storage and a non-root user.
+Official **Yandex.Disk CLI v0.1.6.1082** with persistent storage and a non-root user.
 Default UID/GID: **1000:1000**. Platform: **linux/amd64**; other architectures require emulation.
 
 ## Quick start

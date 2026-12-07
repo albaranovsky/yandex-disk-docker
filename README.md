@@ -2,9 +2,9 @@
 
 [![Docker Hub](https://img.shields.io/badge/Docker_Hub-image-blue?logo=docker)](https://hub.docker.com/r/yadisk/yandex-disk)
 [![GHCR](https://img.shields.io/badge/GHCR-image-blue?logo=github)](https://github.com/albaranovsky/yandex-disk-docker/pkgs/container/yandex-disk-docker)
-[![Yandex.Disk](https://img.shields.io/badge/yandex--disk-0.1.6.1081-blue?logo=yandex)](https://repo.yandex.ru/yandex-disk/)
+[![Yandex.Disk](https://img.shields.io/badge/yandex--disk-0.1.6.1082-blue?logo=yandex)](https://repo.yandex.ru/yandex-disk/)
 
-Docker image for the official **Yandex.Disk CLI v0.1.6.1081**. Configuration and synchronized files persist on the host.
+Docker image for the official **Yandex.Disk CLI v0.1.6.1082**. Configuration and synchronized files persist on the host.
 Runs as **UID/GID 1000:1000** by default; select another user with Compose `user:` or Docker `--user`.
 Only `linux/amd64` is supported; other architectures require emulation.
 
