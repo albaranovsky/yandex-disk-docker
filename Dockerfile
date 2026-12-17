@@ -3,7 +3,7 @@ ARG YADISK_VERSION=0.1.6.1082
 ARG YADISK_SHA256=7db9bab28aa82da3ec5fe36cd34c0352f515ecbe3f693dac9cfc00d67eb30c6c
 
 # --- Stage 1: Download package ---
-FROM curlimages/curl:8.23.0@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93 AS downloader
+FROM curlimages/curl:8.24.0@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c AS downloader
 ARG YADISK_VERSION
 ARG YADISK_SHA256
 ARG YADISK_DEB_URL=https://repo.yandex.ru/yandex-disk/deb/pool/main/y/yandex-disk/yandex-disk_${YADISK_VERSION}_amd64.deb
